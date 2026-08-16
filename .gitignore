@@ -10,3 +10,6 @@ dist/
 .env.*
 !.env.example
 .smoke/
+docs/demo/.venv/
+docs/demo/frames/
+docs/demo/concat.txt

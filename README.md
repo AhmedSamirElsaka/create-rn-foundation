@@ -9,6 +9,12 @@ The CLI resolves latest stable packages, creates a fresh native project, then ov
 
 **Author:** [Ahmed Samir Elsaka](https://github.com/AhmedSamirElsaka)
 
+## Demo
+
+![create-rn-foundation demo](docs/demo/create-rn-foundation-demo.gif)
+
+[Download MP4](docs/demo/create-rn-foundation-demo.mp4) (~37s) — title slides, live onboarding/home/settings captures, and the language-change confirmation alert.
+
 ## Quick start
 
 ```bash

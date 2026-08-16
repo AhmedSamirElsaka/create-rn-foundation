@@ -8,9 +8,11 @@ Public repo: https://github.com/AhmedSamirElsaka/create-rn-foundation
 - [x] Remove machine-local paths from README
 - [x] CI workflow + badge
 - [x] MIT license, SECURITY, CONTRIBUTING
-- [ ] Optional: short demo GIF/video (onboarding → language alert → restart → RTL)
+- [x] Optional: short demo GIF/video (onboarding → language alert → restart → RTL)
 - [x] Tag `v1.0.0` as the first public release
 - [ ] Later: `npm publish` when the CLI API feels stable
+
+Demo assets: [`docs/demo/create-rn-foundation-demo.gif`](../docs/demo/create-rn-foundation-demo.gif) / [`.mp4`](../docs/demo/create-rn-foundation-demo.mp4)
 
 ## Install for users (GitHub first)
 
