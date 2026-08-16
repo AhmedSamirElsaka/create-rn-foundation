@@ -1,0 +1,15 @@
+---
+description: Mock and static content ownership
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Demo data
+
+- Put mock lists, sample records, and static placeholder content in `src/shared/demo-data/<feature>/`.
+- Screens import demo data; do not define substantial mock arrays inside screen files.
+- Keep user-facing copy in i18n, not demo-data.
+- Keep domain types in shared types or the owning feature.
+- Keep real API DTOs and services in the owning feature.
+- Demo data may import shared types only; it must not import feature UI.
+- Replace demo imports with typed service/query hooks when the backend exists.

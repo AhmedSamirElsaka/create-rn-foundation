@@ -1,0 +1,20 @@
+---
+description: Theme tokens, shared UI, styles, accessibility, and RTL
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Design system
+
+- `src/theme/theme.ts` is the only source for colors, spacing, radii, and typography.
+- Consume semantic tokens through `useAppTheme()`; do not import raw palettes in features.
+- Feature UI uses `AppText`, `Button`, `Input`, `FormikInput`, `AppImage`, `Icon`, `AppHeader`, and `ScreenWrapper`.
+- Do not import raw `Text`, `TextInput`, or `Image` in feature code.
+- Use `Button` for standard CTAs. Use `Pressable` only for icon-only or bespoke controls.
+- Wrap every screen in `ScreenWrapper`.
+- Theme-dependent styles use `createStyles(theme: AppTheme)` at the bottom of the file and memoized styles inside the component.
+- Avoid JSX inline style objects. Add a token only for genuinely reusable values.
+- `AppText` defaults to logical left alignment. Do not hardcode right alignment for RTL.
+- Every `TextInput` uses `useTextInputAlign()`.
+- Use `start`, `end`, `marginStart`, and `marginEnd`; never branch layout styles on `I18nManager.isRTL`.
+- Provide accessibility labels where visible content is insufficient and preserve adequate touch targets.

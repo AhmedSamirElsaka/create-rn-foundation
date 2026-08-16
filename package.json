@@ -1,0 +1,59 @@
+{
+  "name": "create-rn-foundation",
+  "version": "1.6.4",
+  "description": "Create a production-minded React Native foundation with latest stable packages, native builds, TypeScript, onboarding, RTL i18n, state, splash, and AI coding rules.",
+  "type": "module",
+  "bin": {
+    "create-rn-foundation": "bin/create-rn-foundation.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "template",
+    "docs",
+    "CHANGELOG.md",
+    "README.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test \"test/**/*.test.js\"",
+    "typecheck": "tsc --noEmit",
+    "validate": "yarn lint && yarn typecheck && yarn test",
+    "smoke": "node ./scripts/smoke-test.js",
+    "prepack": "yarn validate"
+  },
+  "keywords": [
+    "react-native",
+    "react-native-template",
+    "typescript",
+    "rtl",
+    "i18n",
+    "cursor",
+    "claude"
+  ],
+  "author": "Ahmed Samir Elsaka",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AhmedSamirElsaka/create-rn-foundation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AhmedSamirElsaka/create-rn-foundation/issues"
+  },
+  "homepage": "https://github.com/AhmedSamirElsaka/create-rn-foundation#readme",
+  "packageManager": "yarn@1.22.22",
+  "engines": {
+    "node": ">=22.11.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.33.0",
+    "@types/node": "24.3.0",
+    "eslint": "9.33.0",
+    "typescript": "5.9.2"
+  },
+  "dependencies": {
+    "sharp": "0.35.3"
+  }
+}

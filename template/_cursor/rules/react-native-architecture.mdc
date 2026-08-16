@@ -1,0 +1,19 @@
+---
+description: React Native architecture and module boundaries
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# React Native architecture
+
+- Organize product code by feature under `src/features`; keep composition in `src/app` and reusable infrastructure in `src/shared`.
+- Screens coordinate feature components and hooks. Move substantial sections, data access, and business rules out of screens.
+- Keep feature-specific code inside its feature. Promote code to shared only after a genuine second use.
+- Prefer composition over configurable components with many boolean props.
+- Components have narrow typed props, one responsibility, and no hidden global side effects.
+- Put server access in typed feature services. Keep transport DTOs separate from domain/UI models when shapes differ.
+- Put reusable stateful behavior in hooks and pure transformations in plain functions.
+- Use local state by default. Introduce shared state only for distant consumers or restart persistence.
+- Expose focused Redux actions and selectors; do not subscribe screens to entire slices.
+- Avoid barrel files when they create cycles or obscure ownership.
+- Do not create empty architecture folders merely to match a diagram.

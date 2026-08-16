@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://create-rn-foundation.local/colors.schema.json",
+  "title": "create-rn-foundation color scheme",
+  "description": "Light/dark semantic color tokens plus splash and adaptive icon backgrounds. All colors must be #RRGGBB.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["light", "dark"],
+  "properties": {
+    "light": { "$ref": "#/$defs/themeTokens" },
+    "dark": { "$ref": "#/$defs/themeTokens" },
+    "splashBackground": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$",
+      "description": "BootSplash / launch screen background"
+    },
+    "iconBackground": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$",
+      "description": "Adaptive Android icon background and iOS icon canvas"
+    }
+  },
+  "$defs": {
+    "themeTokens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "background",
+        "surface",
+        "surfaceMuted",
+        "surfaceRaised",
+        "text",
+        "textMuted",
+        "primary",
+        "primaryStrong",
+        "primarySoft",
+        "onPrimary",
+        "border",
+        "inputBackground",
+        "danger",
+        "success"
+      ],
+      "properties": {
+        "background": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "surface": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "surfaceMuted": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "surfaceRaised": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "text": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "textMuted": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "primary": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "primaryStrong": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "primarySoft": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "onPrimary": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "border": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "inputBackground": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "danger": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "success": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" }
+      }
+    }
+  }
+}

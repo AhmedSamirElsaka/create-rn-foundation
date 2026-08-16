@@ -1,0 +1,16 @@
+---
+description: Ionicons-first icon and SVG asset usage
+globs: "**/*.{ts,tsx,svg}"
+alwaysApply: false
+---
+
+# Icons
+
+- Use `src/shared/components/Icon.tsx` for standard Ionicons.
+- Pass sizes and semantic theme colors; do not hardcode icon colors in features.
+- Verify names in the installed Ionicons glyphmap. Guessing produces `?` on iOS.
+- Do not import the Ionicons package directly in feature code.
+- Never add `fontWeight` or `fontStyle` to the Ionicons font face.
+- For a missing glyph, add SVG source under `assets/icons/` and a typed `react-native-svg` component.
+- Do not use raster images for inline UI icons.
+- Meaningful icon controls need an accessibility label; decorative icons remain hidden from accessibility.

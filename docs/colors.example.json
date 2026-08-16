@@ -1,0 +1,37 @@
+{
+  "$schema": "./colors.schema.json",
+  "light": {
+    "background": "#F9F9FF",
+    "surface": "#FFFFFF",
+    "surfaceMuted": "#EFF3F9",
+    "surfaceRaised": "#FFFFFF",
+    "text": "#07111F",
+    "textMuted": "#526070",
+    "primary": "#005BB4",
+    "primaryStrong": "#003B73",
+    "primarySoft": "#D7E9FF",
+    "onPrimary": "#FFFFFF",
+    "border": "#DCE3EC",
+    "inputBackground": "#FFFFFF",
+    "danger": "#DC2626",
+    "success": "#16865C"
+  },
+  "dark": {
+    "background": "#07111F",
+    "surface": "#101C2C",
+    "surfaceMuted": "#1A293A",
+    "surfaceRaised": "#152437",
+    "text": "#F9F9FF",
+    "textMuted": "#9AA7B6",
+    "primary": "#7AB8FF",
+    "primaryStrong": "#005BB4",
+    "primarySoft": "#173B61",
+    "onPrimary": "#FFFFFF",
+    "border": "#1A293A",
+    "inputBackground": "#101C2C",
+    "danger": "#F87171",
+    "success": "#51C692"
+  },
+  "splashBackground": "#F1F5F9",
+  "iconBackground": "#F1F5F9"
+}

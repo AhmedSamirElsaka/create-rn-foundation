@@ -1,0 +1,19 @@
+---
+description: State ownership, forms, testing, and async reliability
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# State and testing
+
+- Keep transient UI state local, restart-persistent client state in Redux persist, and server state in React Query.
+- Persist the smallest safe subset. Never persist loading flags, errors, duplicated server payloads, or secrets.
+- Normalize shared entities by ID rather than duplicating nested objects.
+- Model loading, success, empty, and error states explicitly.
+- Use Formik + Yup for multi-field forms; place i18n-aware schemas in the feature's `validation/`.
+- Validate external data at boundaries and convert failures into typed, user-safe outcomes.
+- Test user-visible behavior and public service/hook contracts—not implementation details.
+- Mock network and native boundaries, not internal helpers.
+- Do not use snapshots as the only behavior assertion.
+- Add a regression test for bug fixes when practical.
+- Keep tests deterministic by controlling time, randomness, network, and async completion.

@@ -1,0 +1,16 @@
+---
+description: Shared versus feature-local component placement
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Component placement
+
+- Put design-system primitives and UI used across multiple features in `src/shared/components/`.
+- Put one-flow UI in `src/features/<feature>/components/`.
+- Promote a feature component only when a second feature needs the same behavior and visual contract.
+- Keep feature constants, validation, services, and types beside their feature.
+- Cross-feature domain types belong in `src/shared/types/` only when ownership is truly shared.
+- Do not duplicate headers, fields, or cards across features.
+- Do not move a section to shared merely because it is large.
+- Never import another feature's local component; extract the reusable contract first.

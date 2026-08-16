@@ -1,0 +1,19 @@
+---
+description: Core quality and maintainability standards
+alwaysApply: true
+---
+
+# Project foundations
+
+- Use strict TypeScript with explicit domain types; avoid `any`, unsafe casts, and non-null assertions.
+- Prefer the smallest clear solution. Do not add wrappers, dependencies, or configuration without a current use case.
+- Split modules by responsibility, not arbitrary line count. Remove starter examples, dead code, comments that restate code, and duplicate logic.
+- Keep user-facing copy in `src/shared/i18n/locales/`.
+- Use theme tokens and shared UI primitives instead of hardcoded visual values.
+- Put mock and static content in `src/shared/demo-data/`; never define large demo arrays inside screens.
+- Handle loading, empty, success, and failure states deliberately.
+- Keep platform behavior in `.ios`/`.android` files or behind narrow typed adapters.
+- Never mutate props or state. Store minimal source-of-truth state and derive everything else.
+- Run `yarn validate` after substantive changes.
+- Do not edit lockfiles except through Yarn, generated native resources except through their generator, or build output.
+- Do not invent routes, screens, API domains, or abstractions for hypothetical requirements.

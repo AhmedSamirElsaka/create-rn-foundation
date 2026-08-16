@@ -1,0 +1,20 @@
+---
+description: Practical React Native rendering and runtime performance
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# React Native performance
+
+- Keep state close to consumers and store only minimal source-of-truth values.
+- Derive synchronous values during render; do not use effects to mirror props or duplicate state.
+- Keep effect dependencies correct and clean up subscriptions, timers, listeners, and in-flight work.
+- Keep render functions pure and static constants outside components.
+- Do not apply `memo`, `useMemo`, or `useCallback` reflexively. Use them for expensive work or required stable identity.
+- Avoid broad contexts for frequently changing data; split contexts or use selector-based state.
+- Use virtualized lists for unbounded content with stable keys and lightweight rows.
+- Never use array indexes as keys for mutable or reorderable content.
+- Load heavy features and assets only when needed.
+- Size and cache remote images through `AppImage`.
+- Prefer native-driven animation and avoid JS work during gestures.
+- Profile before trading clarity for hypothetical performance.
