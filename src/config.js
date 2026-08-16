@@ -1,4 +1,4 @@
-export const FOUNDATION_VERSION = '1.6.4';
+export const FOUNDATION_VERSION = '1.0.0';
 export const BASELINE_REACT_NATIVE_VERSION = '0.87.0';
 export const BASELINE_REACT_NATIVE_CLI_VERSION = '20.2.0';
 export const YARN_CLASSIC_VERSION = '1.22.22';

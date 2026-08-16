@@ -9,7 +9,7 @@ Public repo: https://github.com/AhmedSamirElsaka/create-rn-foundation
 - [x] CI workflow + badge
 - [x] MIT license, SECURITY, CONTRIBUTING
 - [ ] Optional: short demo GIF/video (onboarding → language alert → restart → RTL)
-- [ ] Tag `v1.6.4` after first green Actions run
+- [x] Tag `v1.0.0` as the first public release
 - [ ] Later: `npm publish` when the CLI API feels stable
 
 ## Install for users (GitHub first)

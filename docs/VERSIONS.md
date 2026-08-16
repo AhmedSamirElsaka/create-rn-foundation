@@ -21,7 +21,7 @@ toolchain and must not be upgraded independently merely to satisfy “latest.”
 - React Native: `0.87.0`
 - React Native Community CLI: `20.2.0`
 - Node.js: `>=22.11.0`
-- Generator: `1.6.4`
+- Generator: `1.0.0`
 
 Use `--version-policy pinned` for offline/reproducible fallback generation.
 Fallback versions are defined in `src/config.js`.
