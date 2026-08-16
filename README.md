@@ -1,6 +1,6 @@
 # create-rn-foundation
 
-[![Validate](https://github.com/AhmedSamirElsaka/create-rn-foundation/actions/workflows/validate.yml/badge.svg)](https://github.com/AhmedSamirElsaka/create-rn-foundation/actions/workflows/validate.yml)
+[![Validate](https://github.com/AhmedSamirElsaka/create-rn-foundation/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/AhmedSamirElsaka/create-rn-foundation/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Scaffold a **production-minded React Native foundation** — not a fake product app.
