@@ -1,0 +1,31 @@
+# Local / build junk (belt-and-suspenders with package.json "files")
+node_modules/
+coverage/
+dist/
+.smoke/
+*.tgz
+*.log
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+
+# Demo production artifacts only (gif/mp4/README) — not local tooling
+docs/demo/.venv/
+docs/demo/frames/
+docs/demo/concat.txt
+docs/demo/build_demo.py
+
+# Dev-only paths (also omitted via package.json files)
+test/
+scripts/
+eslint.config.js
+tsconfig.json
+yarn.lock
+.github/
+CONTRIBUTING.md
+docs/LAUNCH.md
+docs/RELEASING.md

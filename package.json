@@ -10,12 +10,22 @@
     "bin",
     "src",
     "template",
-    "docs",
+    "docs/colors.schema.json",
+    "docs/colors.example.json",
+    "docs/TEMPLATE.md",
+    "docs/VERSIONS.md",
+    "docs/demo/README.md",
+    "docs/demo/create-rn-foundation-demo.gif",
+    "docs/demo/create-rn-foundation-demo.mp4",
     "CHANGELOG.md",
     "README.md",
     "SECURITY.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "scripts": {
     "lint": "eslint .",
     "test": "node --test \"test/**/*.test.js\"",

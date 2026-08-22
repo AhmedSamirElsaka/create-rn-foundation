@@ -1,6 +1,7 @@
 # create-rn-foundation
 
 [![Validate](https://github.com/AhmedSamirElsaka/create-rn-foundation/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/AhmedSamirElsaka/create-rn-foundation/actions/workflows/validate.yml)
+[![npm version](https://img.shields.io/npm/v/create-rn-foundation.svg)](https://www.npmjs.com/package/create-rn-foundation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Scaffold a **production-minded React Native foundation** — not a fake product app.
@@ -18,7 +19,7 @@ The CLI resolves latest stable packages, creates a fresh native project, then ov
 ## Quick start
 
 ```bash
-npx github:AhmedSamirElsaka/create-rn-foundation MyApp ~/work --lang ar
+npx create-rn-foundation MyApp ~/work --lang ar
 ```
 
 Then:
@@ -33,7 +34,13 @@ yarn android # emulator or device
 Interactive wizard (prompts for name, path, language, images, colors, package manager):
 
 ```bash
-npx github:AhmedSamirElsaka/create-rn-foundation
+npx create-rn-foundation
+```
+
+From GitHub (same CLI, useful before a release hits npm):
+
+```bash
+npx github:AhmedSamirElsaka/create-rn-foundation MyApp ~/work --lang ar
 ```
 
 > **Requirements:** Node.js `>=22.11.0`, Xcode (for iOS), Android SDK (for Android). CocoaPods installs automatically on macOS unless you pass `--skip-pods`.
@@ -86,7 +93,7 @@ create-rn-foundation <AppName> <path> [options]
 ### Full example
 
 ```bash
-npx github:AhmedSamirElsaka/create-rn-foundation TravelMate ~/work \
+npx create-rn-foundation TravelMate ~/work \
   --title-en "Travel Mate" \
   --title-ar "رفيق السفر" \
   --bundle-id com.acme.travelmate \
@@ -104,7 +111,7 @@ npx github:AhmedSamirElsaka/create-rn-foundation TravelMate ~/work \
 Pass a file that matches [`docs/colors.schema.json`](docs/colors.schema.json) (see [`docs/colors.example.json`](docs/colors.example.json)):
 
 ```bash
-npx github:AhmedSamirElsaka/create-rn-foundation TravelMate ~/work --colors ./colors.json
+npx create-rn-foundation TravelMate ~/work --colors ./colors.json
 ```
 
 Minimal shape (all values `#RRGGBB`; omitted tokens fall back to defaults):

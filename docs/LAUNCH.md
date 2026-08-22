@@ -10,15 +10,17 @@ Public repo: https://github.com/AhmedSamirElsaka/create-rn-foundation
 - [x] MIT license, SECURITY, CONTRIBUTING
 - [x] Optional: short demo GIF/video (onboarding → language alert → restart → RTL)
 - [x] Tag `v1.0.0` as the first public release
-- [ ] Later: `npm publish` when the CLI API feels stable
+- [x] `npm publish` `create-rn-foundation@1.0.0` (exclude `.venv` / frames / secrets)
 
 Demo assets: [`docs/demo/create-rn-foundation-demo.gif`](../docs/demo/create-rn-foundation-demo.gif) / [`.mp4`](../docs/demo/create-rn-foundation-demo.mp4)
 
-## Install for users (GitHub first)
+## Install for users
 
 ```bash
-npx github:AhmedSamirElsaka/create-rn-foundation MyApp ~/work --lang ar
+npx create-rn-foundation MyApp ~/work --lang ar
 ```
+
+npm: https://www.npmjs.com/package/create-rn-foundation
 
 ## LinkedIn post (ready to paste)
 
@@ -37,11 +39,12 @@ So I open-sourced **create-rn-foundation**: a CLI that scaffolds a maintainable 
 One command:
 
 ```bash
-npx github:AhmedSamirElsaka/create-rn-foundation MyApp ~/work --lang ar --colors ./colors.json
+npx create-rn-foundation MyApp ~/work --lang ar --colors ./colors.json
 ```
 
 If you build RN apps for bilingual markets (or just want a clean start), try it and tell me what you would add next.
 
+npm: https://www.npmjs.com/package/create-rn-foundation  
 Repo: https://github.com/AhmedSamirElsaka/create-rn-foundation
 
 #ReactNative #TypeScript #MobileDev #OpenSource #RTL
